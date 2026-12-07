@@ -15,7 +15,7 @@ COPY frontend/ ./
 RUN npm run build
 
 FROM node:24-bookworm-slim AS runtime
-ARG YTDLP_VERSION=2026.10.26
+ARG YTDLP_VERSION=2026.12.6
 ENV NODE_ENV=production \
     HOME=/app-data/config \
     APP_DATA_DIR=/app-data/config \
